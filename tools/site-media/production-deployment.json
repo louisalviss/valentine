@@ -1,1 +1,4 @@
-{"id":"70871909-3522-4760-b28c-d251ffdb3111","note":"Last verified production deployment; update only with successful asset readback and corresponding site manifests."}
+{
+  "id": "2f917908-b597-4ce4-a2d8-218276ee01b9",
+  "note": "Verified production; 11/11 SHA readback; new original synthetic canary is recorded in Relats manifest."
+}

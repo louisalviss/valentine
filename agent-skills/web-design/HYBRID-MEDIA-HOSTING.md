@@ -12,3 +12,5 @@ Approved 2026-11-28. Applies to public runtime assets with verified distribution
 
 ## Implementation
 Run the [media deployment tool](../../tools/site-media/README.md). Per-site manifests are the registry authority; no second manually maintained asset index. Audit runs before GitHub Pages deployment. Public upload is explicitly invoked, never a CI side effect.
+
+After any media deployment, run the companion `tools/site-media/regression.py` against the actual published GitHub Pages route (not merely the staged build); retain the JSON QA evidence. The check is on-demand, not a recurring network scan.

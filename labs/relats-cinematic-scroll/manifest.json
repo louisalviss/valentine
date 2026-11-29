@@ -772,6 +772,15 @@
       "sha256": "079d155ce8de707d88e98edce2b56d2617867a4d78d6d456038c82560d45f9c4",
       "hosting": "github-pages",
       "path": "media/world.svg"
+    },
+    "media/automation-scrub.mp4": {
+      "bytes": 7080779,
+      "hosting": "cloudflare-pages-static",
+      "sha256": "8b20cc5407974805c16aad2b127a927710d81450f7c0f4afd0ad4f3365c89bcf",
+      "url": "https://valentine-site-media.pages.dev/relats-cinematic-scroll/8b20cc540797/automation-scrub.mp4",
+      "provenance": "Original synthetic FFmpeg test pattern, no reference footage",
+      "permission_reference": "User-approved infrastructure deployment test",
+      "role": "infrastructure-canary-only"
     }
   },
   "standalone_pages_url": "https://louisalviss.github.io/valentine/labs/relats-cinematic-scroll/",
