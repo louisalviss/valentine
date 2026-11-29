@@ -24,3 +24,6 @@ No catalog promotion or quality gate changes.
 
 ## Separate media origin
 See [MEDIA-ORIGIN.md](MEDIA-ORIGIN.md) for the build-only GitHub Pages + media-origin export utility. The static public hybrid build is now implemented using the owner’s permission statement; no R2 or Functions.
+
+## Infrastructure test
+The separately linked media-origin-test.html now exercises a 7,080,779-byte original synthetic video deployed through the automated hybrid media tool. This extra canary manifest record is not part of the 127-asset approved Relats visual study.
