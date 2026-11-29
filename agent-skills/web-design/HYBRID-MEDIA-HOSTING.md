@@ -8,4 +8,7 @@ Approved 2026-11-28. Applies to public runtime assets with verified distribution
 - Keep public website URLs on GitHub Pages unchanged. Use immutable hash-versioned media paths. Verify rights, full SHA-256 readback, MIME/CORS, playback/model decode, responsive behavior and actual public page. Hosting is not client-ready certification.
 - Direct Upload must preserve the entire previous published media tree plus additions. Never erase existing assets. Preserve canary paths; retain a staging manifest for reconstruction. No R2 public or Pages Functions. Respect free-plan file/deployment limits and bounded attempts.
 - Keep rollback in git history; remove redundant runtime binary from active tree only after CF readback and live QA. Keep light assets unchanged.
-- Relats third-party study remains on VPS pending redistribution rights. Large synthetic video passed seek tests; HTTP Range returned 200, so do not assume byte-range support.
+- Relats V12 is public as a labeled reference demo following the owner’s permission statement; scope not independently verified. Large synthetic video passed seek tests; HTTP Range returned 200, so do not assume byte-range support.
+
+## Implementation
+Run the [media deployment tool](../../tools/site-media/README.md). Per-site manifests are the registry authority; no second manually maintained asset index. Audit runs before GitHub Pages deployment. Public upload is explicitly invoked, never a CI side effect.

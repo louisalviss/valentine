@@ -1,0 +1,18 @@
+{
+  "canary/large-scrub.mp4": {
+    "bytes": 19382052,
+    "sha256": "1057c230cf58b1bde8ad745127df576b8c4a75731d113e726af6eabc3fa4e214"
+  },
+  "canary/poster.svg": {
+    "bytes": 408,
+    "sha256": "39f4f9e50717b32fdbeb3299d4fb5fac33178cbb95eb4cf4f41acba5c67b1fe1"
+  },
+  "canary/scrub.mp4": {
+    "bytes": 28558,
+    "sha256": "65bcee158f968f8d78a309a5cf5ea3cbeaaa76a65e1fd2e272c355f95f478938"
+  },
+  "index.txt": {
+    "bytes": 20,
+    "sha256": "e19c89b3ae5808da08050a37ffb934e0e28f50da2208b565addb3340eb9f2ac5"
+  }
+}

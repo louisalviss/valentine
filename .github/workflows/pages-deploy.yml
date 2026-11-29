@@ -24,6 +24,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+      - name: Validate media manifest and policy
+        run: |
+          python3 -m unittest discover -s tools/site-media -v
+          python3 tools/site-media/media.py audit
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site
