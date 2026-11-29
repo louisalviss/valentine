@@ -7,7 +7,7 @@ User accepted V12 on 2026-11-28. KEEP AS LAB / REVIEW, not a promoted pattern, n
 - [Original reference](https://toptier.relats.com/)
 
 ## Source and reproduction
-`source/index.html` is the byte-identical V12 implementation. For an authorized local replay, put the separately held matching reference media under `source/media/` according to manifest.json and serve over HTTP. The public repository intentionally excludes the original Relats videos, images and derived atlas/posters: media rights are unverified. This lab's Pages entry is a reference landing page linking the already deployed technical study, not a standalone copy of the site. Preserve provenance; do not market it as original client work.
+The approved V12 HTML remains byte-identical in `source/index.html`. The lab root `index.html` is the public hybrid build with the same interaction code, a five-file media URL mapping, and explicit demo attribution in the footer. 122 files ≤ 5 MB are local in `media/`; five larger videos are on the shared static Cloudflare Pages origin, pinned by SHA-256 in manifest.json. All 127 assets match the archived manifest bytes. The owner reported having requested permission to publish reference media; permission scope has not been independently verified. This is a labeled reference demo, not official Relats or a client-ready/commercial portfolio.
 
 ## Reusable grammar and implementation rules
 - Keep one dominant fullscreen moving object; sticky stage with scroll-driven bidirectional seeking.
@@ -23,4 +23,4 @@ WebKit 390x844 and 1440x900 normal media, 320x568 with MP4 blocked: sticky stage
 No catalog promotion or quality gate changes.
 
 ## Separate media origin
-See [MEDIA-ORIGIN.md](MEDIA-ORIGIN.md) for the build-only GitHub Pages + media-origin export utility. Public deployment remains blocked pending asset permission and bounded-cost public hosting verification.
+See [MEDIA-ORIGIN.md](MEDIA-ORIGIN.md) for the build-only GitHub Pages + media-origin export utility. The static public hybrid build is now implemented using the owner’s permission statement; no R2 or Functions.
